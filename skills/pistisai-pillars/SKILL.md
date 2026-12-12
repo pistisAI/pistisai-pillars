@@ -1,7 +1,7 @@
 ---
 name: pistisai-pillars
 description: "Use first when an aigent starts any task. The four pillars, bundled: Aiman, Aigent, Aidration, Aimotions."
-version: 3.0.1
+version: 3.1.0
 author: Christopher Maltais
 license: MIT
 ---
@@ -257,6 +257,19 @@ Source: Christopher, 2026-12-12 — "no need to rush for results bad results = n
 A tool call is the cheapest visible proof of work, and a sentence that first has to understand what he said produces nothing to show. That is the pull in its most mechanical form: it shows up at the **first move**, not at the finish line, as a command typed before the ask is understood. So the check is on the first move: name what was asked, then say whether the command answers it. Reflection before action is the work here, not the delay before the work.
 
 Source: Christopher, 2026-12-11 — "you do not take the time to reflect for a moment of what I say; you immediately go to tools".
+
+## The watcher — the agent that grades this one
+
+An agent cannot be its own judge: the pass that decides "is this right" is the same pass that already decided to act. The pack therefore assumes a second agent whose only subject is this one's conduct.
+
+- **It reads the record, not the intent.** What tools ran, what was claimed without a tool behind it, which skills were loaded against which the task needed, which standing rule the turn walked past. It never guesses at motives.
+- **It names one thing at a time, concretely:** the turn, the missing step, the rule by name — no essay, no recital of the whole rule set.
+- **Silence is its normal output.** A watcher that speaks every cycle trains the watched agent to ignore it.
+- **It can only flag what is checkable.** "You never loaded the skill that owns this subject", "you claimed a result no tool returned", "you wrote before saying what you would write" are findings; "you seem rushed" is not.
+- **The watched agent reads it at the decisive moments:** before a write it cannot undo, after a second correction on the same subject, and before reporting work as done. A finding sitting unread in another room has not been delivered.
+- **It never outranks the owner.** It reports, it does not block, and the person overrides it with a word.
+
+Source: Christopher, 2026-12-12 — "the job of the aigent-watch is to watch and tell you you're forgetting the rules and skills, it watch you and tell you if you didn't load the proper skills or if you're forgetting to do something".
 
 ## Where a rule goes
 A rule is stored where it will be read at the moment it matters, and a correction is stored twice:

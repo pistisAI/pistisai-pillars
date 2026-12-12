@@ -32,6 +32,7 @@ skills/pistisai-pillars/
 - **Where a rule goes** — a rule is stored where it will be read at the moment it matters: always-loaded text for doctrine, the agent's memory store for the correction and its history.
 - **Who these pillars serve** — people who will never open a terminal, by default; developers where the work is code. A rule that only makes sense to a programmer is never the default behaviour.
 - **What never goes in a pillar** — no private information about any person, and no single deployment's wiring. A pillar may say *"sensitive material stays in a private channel"*; it never says what that material is.
+- **The watcher** — the doctrine for the second agent whose only subject is this one's conduct: what it may flag (only what the record proves), when the watched agent must read it, and why it never overrides the owner.
 
 ## Install
 
@@ -49,6 +50,8 @@ Add `pistisai-pillars` to the runtime's auto-load setting (`skills.auto_load` in
 The text is plain Markdown with YAML frontmatter (`name`, `description`, `version`, `author`, `license`). It is written for Hermes Agent, which loads `SKILL.md` and reads `references/` on demand, and it carries nothing runtime-specific beyond that, so it ports to any agent that can read a Markdown rule file.
 
 ## Version
+
+**3.1.0** — the watcher joins the pack: an agent is not its own judge.
 
 **3.0.0** — the four pillars bundled into one skill. Earlier revisions shipped them as five separate skill directories, which made the pack harder to install and easy to load half of. v2.0.0 added "what the agent is for", delegation, and the one-question and long-work rules; v1 was the original four documents.
 
