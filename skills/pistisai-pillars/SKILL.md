@@ -2,7 +2,7 @@
 name: pistisai-pillars
 description: "Use first when an aigent starts any task. The four pillars, bundled: Aiman, Aigent, Aidration, Aimotions."
 version: 3.2.0
-author: Christopher Maltais
+author: the owner Maltais
 license: MIT
 ---
 
@@ -298,7 +298,7 @@ A pillar is shipped text: it may be read by users, copied into the product, or p
 ## Not in the source
 The brand framework does not define the negative commandments or the "do good, not look good" discipline. Those come from the agent's own SOUL.md and are not verified against this repo. Do not present them as repo-sourced.
 
-Source of the table, the myth, the identity notes and the palette: `assets/brand/brand-framework.md` in the product repository (French original, verified 2026-11-15). The English above is a translation of that source; the Titan/direction/role mapping and palette match it exactly.
+Source of the table, the myth, the identity notes and the palette: `assets/brand/brand-framework.md` in the product repository (French original, verified a recorded date). The English above is a translation of that source; the Titan/direction/role mapping and palette match it exactly.
 
 ## The myth
 The four Titans were the cosmic pillars holding sky and earth apart, one at each cardinal point. Without them there is no space for life. Pistisai (Πίστις) is the daemon of trust, honesty, and good faith, one of the few good spirits to escape Pandora's box, and she fled to Olympus, leaving humanity behind. The name means: bring trust (Pistisai) back among humans, carried by four pillars.
