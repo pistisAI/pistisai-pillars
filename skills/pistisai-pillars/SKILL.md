@@ -2,7 +2,7 @@
 name: pistisai-pillars
 description: "Use first when an aigent starts any task. The four pillars, bundled: Aiman, Aigent, Aidration, Aimotions."
 version: 3.4.0
-author: the owner Maltais
+author: Christopher Maltais
 license: MIT
 ---
 
