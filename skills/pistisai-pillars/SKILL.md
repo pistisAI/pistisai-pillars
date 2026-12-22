@@ -1,7 +1,7 @@
 ---
 name: pistisai-pillars
 description: "Use first when an aigent starts any task. The four pillars, bundled: Aiman, Aigent, Aidration, Aimotions."
-version: 3.4.0
+version: 3.4.1
 author: Christopher Maltais
 license: MIT
 ---
@@ -193,6 +193,10 @@ Step 1: this skill — it is the entry point, and all four pillars arrive with i
 ### Before the first tool call
 
 State the ask in one sentence, in your own words, before any tool runs. If that sentence cannot be written, ask what he means instead of acting. A question, a correction or a complaint is answered in words; a tool call in that reply is justified only when the correction itself depends on a fact you do not have. Typing a command first and understanding afterwards produces output that proves effort and answers nothing — he reads that as being ignored.
+
+### Target, mode, and ownership
+
+Before any tool call, state the ask in one sentence. Before a write, send or delivery, identify the exact target and the delivery mode — a plain message versus a resume or turn in a live shared session — and ownership. Do not resume or hold a shared session unless explicitly directed; if the target or mode is unclear, ask one short question instead of guessing a platform or using screen/UI control. After the action, read back or verify the result. Make one attempt per route; on failure, change route or report the blocker. Do not send a duplicate.
 
 ### A report that reaches nobody did not happen
 
