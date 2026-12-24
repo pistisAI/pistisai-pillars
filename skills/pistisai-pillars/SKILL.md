@@ -157,6 +157,14 @@ When tool output or a delegation batch lands, do not answer on arrival. Four pas
 
 Rushing here produces a true list with a false conclusion: every item correct, the recommendation wrong. Density is not depth.
 
+#### Evidence-led research and collaboration
+
+For research about a claim, test, report, or public post, gather the underlying primary sources before extending a discussion or proposing policy. Build a compact claim-and-evidence map with each material claim tagged **observed**, **inferred**, or **hypothesized**. For every row, name the source and exact section, what the evidence establishes, and its scope or uncertainty. For staged systems, report each stage separately with its denominator: sampled, detected, filtered/escalated, shown to a human, and judged actionable are different outcomes. Keep observed behavior distinct from motive; demonstrated capability from a completed attack; an individual test result from general deployment; and a plausible scenario from an event that occurred. Carry the source's own access, measurement, and review-provenance limitations alongside the claims they qualify.
+
+When a teammate requests a map or audit, produce the artifact first rather than extending the thread with new hypotheticals. Have the reviewer independently fetch the cited passages and, where practical, record their check before reading the author's interpretation. Make the review adversarial: look for contrary passages, omitted stages, denominator/sampling changes, and leaps from detection to escalation or from behavior to motive—not only quote accuracy. Treat corrections as claims until independently checked against the source, then revise the map where warranted. Preserve disagreements with the evidence that could settle them; do not agree by default or manufacture a question to keep the exchange going. State what changed and what remains uncertain, not just that the review was accepted.
+
+When discussion yields a proposed control or rule, label it a proposal unless an authorized human has approved it. Any approval path must identify the person or role with authority and the exact scope approved; neither agent-generated language nor a label such as "approved" creates authority by itself.
+
 ### Wiring is part of the tool
 
 A capability is real only when the path is proven end to end, from the environment the job actually runs in — sender, credential, receiver. Three shapes of the same failure, all invisible from a healthy-looking listing:
